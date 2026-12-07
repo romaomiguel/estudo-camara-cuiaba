@@ -1,0 +1,210 @@
+@if (disciplina(); as d) {
+  @if (conteudo(); as c) {
+    <div class="pagina">
+      <header class="curso-topo" [attr.data-area]="d.area">
+        <mat-icon class="curso-fundo">{{ d.icone }}</mat-icon>
+        <p class="etiqueta">Disciplina {{ d.numero }} · banca Instituto Selecon</p>
+        <h1>{{ d.nome }}</h1>
+        <ul class="curso-dados">
+          <li><mat-icon>menu_book</mat-icon> {{ c.topicos.length }} aulas</li>
+          <li><mat-icon>quiz</mat-icon> {{ c.questoes.length }} questões</li>
+          <li><mat-icon>style</mat-icon> {{ cartoes().length }} flashcards</li>
+          <li><mat-icon>schedule</mat-icon> ≈ {{ minutos() }} min de leitura</li>
+          @if (rotuloPeso(); as peso) {
+            <li><mat-icon>flag</mat-icon> peso {{ peso }}</li>
+          }
+        </ul>
+        <div class="curso-progresso">
+          <span>{{ percentual() }}% concluído · {{ estudados() }} de {{ c.topicos.length }} aulas</span>
+          <mat-progress-bar mode="determinate" [value]="percentual()" aria-label="Progresso no curso" />
+        </div>
+      </header>
+
+      <mat-tab-group
+        [selectedIndex]="aba()"
+        mat-stretch-tabs="true"
+        animationDuration="0ms"
+        [preserveContent]="true"
+        aria-label="Seções da disciplina"
+      >
+        <mat-tab>
+          <ng-template mat-tab-label>
+            <mat-icon class="icone-aba">menu_book</mat-icon>
+            Aulas
+          </ng-template>
+
+          <div class="aba">
+            @if (c.intro) {
+              <div class="intro"><app-markdown [texto]="c.intro" /></div>
+            }
+
+            @if (audio.suportado) {
+              <div class="ouvir-tudo">
+                <button mat-flat-button (click)="ouvir(0)">
+                  <mat-icon>headphones</mat-icon> Ouvir a disciplina inteira
+                </button>
+                <span class="dica">Leitura em português pela voz do aparelho — ótimo com fone.</span>
+              </div>
+            }
+
+            <mat-accordion displayMode="flat">
+              @for (t of c.topicos; track t.id) {
+                <mat-expansion-panel [expanded]="t.id === aula()">
+                  <mat-expansion-panel-header>
+                    <mat-panel-title>
+                      @if (progresso.estudado(d.id, t.id)) {
+                        <mat-icon class="ok" aria-label="Estudado">check_circle</mat-icon>
+                      } @else {
+                        <mat-icon class="pendente" aria-hidden="true">radio_button_unchecked</mat-icon>
+                      }
+                      <span class="aula-titulo">
+                        <span class="aula-num etiqueta">Aula {{ ($index + 1).toString().padStart(2, '0') }}</span>
+                        {{ limpo(t.titulo) }}
+                      </span>
+                      @if (falando(t.id)) {
+                        <mat-icon class="falando" aria-label="Lendo este tópico agora">volume_up</mat-icon>
+                      }
+                    </mat-panel-title>
+                  </mat-expansion-panel-header>
+
+                  @if (t.edital || t.fonte) {
+                    <aside class="origem-topico" aria-label="Edital e fonte">
+                      @if (t.edital) {
+                        <p><mat-icon>assignment</mat-icon><span><strong>Edital:</strong> <app-markdown [texto]="t.edital" [inline]="true" /></span></p>
+                      }
+                      @if (t.fonte) {
+                        <p><mat-icon>verified</mat-icon><span><strong>Fonte:</strong> <app-markdown [texto]="t.fonte" [inline]="true" /></span></p>
+                      }
+                    </aside>
+                  }
+
+                  <app-markdown [texto]="t.conteudo" />
+
+                  @if (t.fixacao.length) {
+                    <aside class="fixacao" aria-label="Fixação">
+                      <h4>
+                        <mat-icon>bolt</mat-icon>
+                        Fixação@if (t.fixacaoTitulo) { · {{ t.fixacaoTitulo }} }
+                      </h4>
+                      <ol>
+                        @for (f of t.fixacao; track $index) {
+                          <li><app-markdown [texto]="f" [inline]="true" /></li>
+                        }
+                      </ol>
+                    </aside>
+                  }
+
+                  <div class="etapas">
+                    <mat-checkbox
+                      [checked]="progresso.marcado('revisao', d.id, t.id)"
+                      (change)="progresso.alternar('revisao', d.id, t.id)"
+                    >Revisei</mat-checkbox>
+                    <mat-checkbox
+                      [checked]="progresso.marcado('questoes', d.id, t.id)"
+                      (change)="progresso.alternar('questoes', d.id, t.id)"
+                    >Fiz questões</mat-checkbox>
+                  </div>
+
+                  <mat-action-row>
+                    @if (audio.suportado) {
+                      <button mat-stroked-button (click)="ouvir($index)">
+                        <mat-icon>headphones</mat-icon> Ouvir daqui
+                      </button>
+                    }
+                    @if (progresso.estudado(d.id, t.id)) {
+                      <button mat-stroked-button (click)="progresso.alternarEstudado(d.id, t.id)">
+                        <mat-icon>undo</mat-icon> Desmarcar
+                      </button>
+                    } @else {
+                      <button mat-flat-button (click)="progresso.alternarEstudado(d.id, t.id)">
+                        <mat-icon>check</mat-icon> Marcar como estudado
+                      </button>
+                    }
+                  </mat-action-row>
+                </mat-expansion-panel>
+              }
+            </mat-accordion>
+          </div>
+        </mat-tab>
+
+        <mat-tab>
+          <ng-template mat-tab-label>
+            <mat-icon class="icone-aba">bolt</mat-icon>
+            Resumo
+          </ng-template>
+
+          <div class="aba">
+            <p class="dica">Os macetes de cada aula num só lugar, para a revisão rápida.</p>
+            @for (r of resumo(); track r.numero) {
+              <section class="resumo-aula">
+                <h3><span class="etiqueta">Aula {{ r.numero.toString().padStart(2, '0') }}</span> {{ r.titulo }}</h3>
+                <ol>
+                  @for (f of r.fixacao; track $index) {
+                    <li><app-markdown [texto]="f" [inline]="true" /></li>
+                  }
+                </ol>
+              </section>
+            } @empty {
+              <p class="dica">Esta disciplina não tem macetes cadastrados.</p>
+            }
+          </div>
+        </mat-tab>
+
+        <mat-tab>
+          <ng-template mat-tab-label>
+            <mat-icon class="icone-aba">quiz</mat-icon>
+            Questões
+          </ng-template>
+
+          <div class="aba">
+            <app-quiz [disciplinaId]="d.id" [questoes]="c.questoes" />
+          </div>
+        </mat-tab>
+
+        <mat-tab>
+          <ng-template mat-tab-label>
+            <mat-icon class="icone-aba">style</mat-icon>
+            Flashcards
+          </ng-template>
+
+          <div class="aba">
+            <app-flashcards [cartoes]="cartoes()" />
+          </div>
+        </mat-tab>
+
+        <mat-tab>
+          <ng-template mat-tab-label>
+            <mat-icon class="icone-aba">account_tree</mat-icon>
+            Mapa
+          </ng-template>
+
+          <ng-template matTabContent>
+            <div class="aba">
+              @defer {
+                <app-mapa-mental [titulo]="d.nome" [topicos]="c.topicos" />
+              } @placeholder {
+                <p class="dica">Carregando o mapa…</p>
+              }
+            </div>
+          </ng-template>
+        </mat-tab>
+      </mat-tab-group>
+    </div>
+  } @else {
+    <div class="pagina vazio">
+      <mat-icon class="icone-grande">hourglass_empty</mat-icon>
+      <h1 class="titulo-pagina">{{ d.nome }}</h1>
+      <p class="subtitulo">
+        O conteúdo desta disciplina ainda está em preparação
+        (arquivo <code>{{ d.arquivo }}</code> da série de estudo).
+      </p>
+      <a mat-flat-button routerLink="/">Voltar ao início</a>
+    </div>
+  }
+} @else {
+  <div class="pagina vazio">
+    <mat-icon class="icone-grande">search_off</mat-icon>
+    <h1 class="titulo-pagina">Disciplina não encontrada</h1>
+    <a mat-flat-button routerLink="/">Voltar ao início</a>
+  </div>
+}

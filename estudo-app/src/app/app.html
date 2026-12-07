@@ -1,0 +1,86 @@
+<mat-toolbar class="barra">
+  <button mat-icon-button (click)="alternarMenu()" aria-label="Abrir ou fechar o menu">
+    <mat-icon>menu</mat-icon>
+  </button>
+  <a class="marca" routerLink="/" aria-label="Ir para o painel">
+    <span class="logo"><mat-icon>how_to_vote</mat-icon></span>
+    <span class="marca-textos">
+      <span class="marca-titulo">Plenário</span>
+      <span class="marca-sub">Câmara de Cuiabá · Analista de TI · 2026</span>
+    </span>
+  </a>
+  <span class="espaco"></span>
+  <a class="chama" routerLink="/desempenho" [attr.aria-label]="progresso.sequencia() + ' dias seguidos de estudo'">
+    <mat-icon>whatshot</mat-icon>
+    <span>{{ progresso.sequencia() }}</span>
+  </a>
+  <button mat-icon-button [matMenuTriggerFor]="menuTema" aria-label="Escolher tema">
+    <mat-icon>{{ iconeDoTema() }}</mat-icon>
+  </button>
+  <mat-menu #menuTema="matMenu">
+    @for (t of temas; track t.id) {
+      <button mat-menu-item (click)="progresso.definirTema(t.id)">
+        <mat-icon>{{ t.icone }}</mat-icon>
+        <span>{{ t.nome }}</span>
+      </button>
+    }
+  </mat-menu>
+</mat-toolbar>
+
+<mat-sidenav-container class="container">
+  <mat-sidenav
+    class="menu"
+    [mode]="compacto() ? 'over' : 'side'"
+    [opened]="menuAberto()"
+    (closedStart)="menuAberto.set(false)"
+  >
+    <mat-nav-list>
+      <h3 matSubheader>Área do aluno</h3>
+      @for (item of navegacao; track item.rota) {
+        <a
+          mat-list-item
+          [routerLink]="item.rota"
+          routerLinkActive
+          #ativo="routerLinkActive"
+          [routerLinkActiveOptions]="{ exact: item.rota === '/' }"
+          [activated]="ativo.isActive"
+          (click)="aoNavegar()"
+        >
+          <mat-icon matListItemIcon>{{ item.icone }}</mat-icon>
+          <span matListItemTitle>{{ item.nome }}</span>
+        </a>
+      }
+
+      <h3 matSubheader>Meus cursos</h3>
+      @for (area of areas; track area.id) {
+        <p class="area-menu etiqueta">{{ area.nome }}</p>
+        @for (d of area.disciplinas; track d.id) {
+          @if (d.disponivel) {
+            <a
+              mat-list-item
+              [routerLink]="['/disciplina', d.id]"
+              routerLinkActive
+              #ativo="routerLinkActive"
+              [activated]="ativo.isActive"
+              (click)="aoNavegar()"
+            >
+              <mat-icon matListItemIcon>{{ d.icone }}</mat-icon>
+              <span matListItemTitle>{{ d.nomeCurto }}</span>
+            </a>
+          } @else {
+            <a mat-list-item class="em-breve" aria-disabled="true" tabindex="-1">
+              <mat-icon matListItemIcon>{{ d.icone }}</mat-icon>
+              <span matListItemTitle>{{ d.nomeCurto }}</span>
+              <span matListItemLine>Em breve</span>
+            </a>
+          }
+        }
+      }
+    </mat-nav-list>
+  </mat-sidenav>
+
+  <mat-sidenav-content>
+    <router-outlet />
+    <app-player />
+  </mat-sidenav-content>
+</mat-sidenav-container>

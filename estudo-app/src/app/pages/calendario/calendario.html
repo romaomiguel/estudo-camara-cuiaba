@@ -1,0 +1,115 @@
+<div class="pagina larga">
+  <h1 class="titulo-pagina">Calendário do plano</h1>
+  <p class="subtitulo">
+    Seu plano de 27/10 até a prova, dia a dia: TI, a lei da semana e a matéria de base.
+    Toque num dia para ver o que estudar e marcar como feito.
+  </p>
+
+  <section class="resumo">
+    <div class="estat"><span class="valor">{{ feitos() }}/{{ total }}</span><span class="rotulo">dias feitos</span></div>
+    <div class="estat">
+      <span class="valor">{{ pendentes() }}</span>
+      <span class="rotulo">{{ pendentes() === 1 ? 'dia passado sem marcar' : 'dias passados sem marcar' }}</span>
+    </div>
+    <div class="estat"><span class="valor">{{ faltam() }}</span><span class="rotulo">dias até a prova</span></div>
+  </section>
+
+  <div class="layout">
+    <section class="mes" aria-label="Calendário">
+      <header class="mes-topo">
+        <button mat-icon-button aria-label="Mês anterior" [disabled]="mesAtual() === 0" (click)="mesAtual.set(mesAtual() - 1)">
+          <mat-icon>chevron_left</mat-icon>
+        </button>
+        <h2>{{ meses[mesAtual()].nome }}</h2>
+        <button mat-button class="ir-hoje" (click)="irParaHoje()">Hoje</button>
+        <button mat-icon-button aria-label="Próximo mês" [disabled]="mesAtual() === meses.length - 1" (click)="mesAtual.set(mesAtual() + 1)">
+          <mat-icon>chevron_right</mat-icon>
+        </button>
+      </header>
+
+      <div class="grade">
+        @for (n of semanaNomes; track $index) { <span class="cab">{{ n }}</span> }
+        @for (c of meses[mesAtual()].celulas; track $index) {
+          @if (!c) {
+            <span></span>
+          } @else if (!c.dia) {
+            <span class="vazio">{{ c.numero }}</span>
+          } @else {
+            <button
+              class="celula"
+              [attr.data-estado]="estado(c.iso)"
+              [attr.data-tipo]="c.dia.tipo"
+              [class.sel]="c.iso === selecionado()"
+              [attr.aria-label]="(data(c.iso) | date: 'EEEE, d MMMM') + (estado(c.iso) === 'feito' ? ', feito' : '')"
+              (click)="selecionar(c.iso)"
+            >
+              <span class="num">{{ c.numero }}</span>
+              @if (estado(c.iso) === 'feito') {
+                <mat-icon class="marca">check</mat-icon>
+              } @else if (c.dia.tipo === 'prova') {
+                <mat-icon class="marca">flag</mat-icon>
+              } @else {
+                <span class="ponto"></span>
+              }
+            </button>
+          }
+        }
+      </div>
+
+      <ul class="legenda">
+        <li><span class="bola feito"></span>Feito</li>
+        <li><span class="bola atrasado"></span>Sem marcar</li>
+        <li><span class="bola hoje"></span>Hoje</li>
+        <li><span class="bola fds"></span>Sáb/Dom</li>
+      </ul>
+    </section>
+
+    @if (dia(); as d) {
+      <section class="detalhe" [attr.data-estado]="estado(d.data)">
+        <header class="detalhe-topo">
+          <div>
+            <p class="semana">Semana {{ d.semana }} · {{ rotuloTipo(d) }}</p>
+            <h2>{{ data(d.data) | date: "EEEE, d 'de' MMMM" }}</h2>
+          </div>
+          <mat-checkbox [checked]="progresso.diaFeito(d.data)" (change)="progresso.alternarDia(d.data)">Feito</mat-checkbox>
+        </header>
+
+        <ul class="itens">
+          @for (i of d.itens; track $index) {
+            <li class="item" [attr.data-area]="i.area">
+              <mat-icon class="ic">{{ icone[i.area] }}</mat-icon>
+              <div class="corpo">
+                <span class="area">{{ i.area }}</span>
+                <p class="texto">{{ i.texto }}</p>
+                @if (i.links.length) {
+                  <div class="links">
+                    @for (l of i.links; track l) {
+                      @let a = aula(l);
+                      <a class="aula" [class.lida]="estudada(l)" [routerLink]="['/disciplina', a.disciplina]" [queryParams]="{ aula: a.topico }">
+                        <mat-icon>{{ estudada(l) ? 'task_alt' : 'arrow_outward' }}</mat-icon>
+                        <span>{{ a.nome }}</span>
+                      </a>
+                    }
+                  </div>
+                }
+              </div>
+            </li>
+          }
+        </ul>
+
+        @if (estado(d.data) === 'feito' && d.data < hoje) {
+          <p class="revisar">
+            <mat-icon>replay</mat-icon>
+            <span>Já estudado. Para revisar, abra as aulas acima e marque a etapa <strong>Revisão</strong> no edital verticalizado.</span>
+          </p>
+        }
+      </section>
+    }
+  </div>
+
+  <p class="nota">
+    Montado a partir do seu "Plano de Estudos CMC 2026 v2". Os dias com ☑ no plano (23, 24 e 25/11 e 30/11)
+    já entram como feitos, e as aulas de Engenharia de Software e de SQL ficam como estudadas, com a revisão em aberto.
+    Ficaram de fora os itens que o próprio plano marca como fora do edital: WAN, CMMI e IN SGD 01/2019.
+  </p>
+</div>
