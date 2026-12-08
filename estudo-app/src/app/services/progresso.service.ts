@@ -15,6 +15,20 @@ export interface Resultado {
   data: string;
 }
 
+/** Rodada de questões em andamento numa disciplina (para continuar depois de fechar o app). */
+export interface RodadaSalva {
+  /** Ids das questões da rodada, na ordem. */
+  fila: string[];
+  indice: number;
+  escolha: number | null;
+  respondida: boolean;
+  acertos: number;
+  /** Ids das questões erradas até agora. */
+  erradas: string[];
+  terminou: boolean;
+  completa: boolean;
+}
+
 export interface SimuladoFeito {
   data: string;
   segundos: number;
@@ -47,6 +61,8 @@ interface Estado {
   calendario: string[];
   /** Já importou os dias marcados no plano em .docx (só acontece uma vez). */
   importouPlano: boolean;
+  /** Rodada de questões em andamento, por disciplina. */
+  rodadas: Record<string, RodadaSalva>;
 }
 
 const CHAVE = 'estudo-cuiaba:v1';
@@ -61,6 +77,7 @@ const VAZIO: Estado = {
   tema: 'auto',
   calendario: [],
   importouPlano: false,
+  rodadas: {},
 };
 
 export const paraIso = (d: Date): string =>
@@ -155,6 +172,15 @@ export class ProgressoService {
       const resultado: Resultado = { acertos, total, melhor, data: new Date().toISOString() };
       return this.comAtividade({ ...e, resultados: { ...e.resultados, [disciplina]: resultado } });
     });
+  }
+
+  rodada(disciplina: string): RodadaSalva | undefined {
+    return this.estado().rodadas[disciplina];
+  }
+
+  /** Guarda a rodada a cada resposta; assim sair e voltar ao app não perde nada. */
+  salvarRodada(disciplina: string, rodada: RodadaSalva): void {
+    this.estado.update((e) => ({ ...e, rodadas: { ...e.rodadas, [disciplina]: rodada } }));
   }
 
   registrarSimulado(feito: SimuladoFeito): void {
