@@ -1,4 +1,4 @@
-import { Component, ElementRef, computed, inject, input, linkedSignal } from '@angular/core';
+import { Component, ElementRef, computed, effect, inject, input, linkedSignal, untracked } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
 import { MatExpansionModule } from '@angular/material/expansion';
@@ -6,7 +6,7 @@ import { MatIconModule } from '@angular/material/icon';
 import { MatProgressBarModule } from '@angular/material/progress-bar';
 import { MatRadioChange, MatRadioModule } from '@angular/material/radio';
 import { Questao, ROTULO_TIPO } from '../data/modelos';
-import { ProgressoService } from '../services/progresso.service';
+import { ProgressoService, RodadaSalva } from '../services/progresso.service';
 import { MarkdownComponent } from './markdown';
 
 interface Rodada {
@@ -56,11 +56,53 @@ export class Quiz {
   protected readonly letras = 'ABCDEFGH';
   protected readonly rotuloTipo = ROTULO_TIPO;
 
-  /** Reinicia sozinho se a disciplina (e suas questões) mudar. */
+  /** Retoma a rodada salva da disciplina; se não houver (ou o conteúdo mudou), começa uma nova. */
   protected readonly r = linkedSignal<Questao[], Rodada>({
     source: this.questoes,
-    computation: (qs) => novaRodada(qs, true),
+    computation: (qs) => untracked(() => this.restaurar(qs)) ?? novaRodada(qs, true),
   });
+
+  constructor() {
+    // Cada mudança na rodada (resposta, próxima, refazer) vai para o navegador.
+    effect(() => {
+      const r = this.r();
+      const id = untracked(() => this.disciplinaId());
+      untracked(() => this.progresso.salvarRodada(id, this.paraSalvar(r)));
+    });
+  }
+
+  private paraSalvar(r: Rodada): RodadaSalva {
+    return {
+      fila: r.fila.map((q) => q.id),
+      indice: r.indice,
+      escolha: r.escolha,
+      respondida: r.respondida,
+      acertos: r.acertos,
+      erradas: r.erradas.map((q) => q.id),
+      terminou: r.terminou,
+      completa: r.completa,
+    };
+  }
+
+  private restaurar(qs: Questao[]): Rodada | null {
+    const salva = this.progresso.rodada(this.disciplinaId());
+    if (!salva) return null;
+    const porId = new Map(qs.map((q) => [q.id, q]));
+    const fila = salva.fila.map((id) => porId.get(id));
+    if (!fila.length || fila.some((q) => !q) || salva.indice >= fila.length) return null;
+    // Rodada completa antiga, mas a matéria ganhou questões: acrescenta as novas no fim.
+    const novas = salva.completa ? qs.filter((q) => !salva.fila.includes(q.id)) : [];
+    return {
+      fila: [...(fila as Questao[]), ...novas],
+      indice: salva.indice,
+      escolha: salva.escolha,
+      respondida: salva.respondida,
+      acertos: salva.acertos,
+      erradas: salva.erradas.map((id) => porId.get(id)).filter((q): q is Questao => !!q),
+      terminou: salva.terminou && !novas.length,
+      completa: salva.completa,
+    };
+  }
 
   protected readonly atual = computed(() => this.r().fila[this.r().indice]);
   protected readonly total = computed(() => this.r().fila.length);
