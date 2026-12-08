@@ -18,6 +18,7 @@ peso: medio
 - **Selecon, com gabarito oficial:**
   - Câmara de Cuiabá 2021: Analista (Q13 a Q15) e Técnico (Q10 a Q12);
   - LIMPURB Cuiabá 2022;
+  - Câmara de Várzea Grande 2022, Técnico em Informática (Q23 a Q25; a Q21 depende de ícones e a Q22 cobra o Windows 8.1, fora do edital);
   - Boa Vista-RR 2019.
 - **Da apostila:** Selecon, com o gabarito da apostila. As duas de LGPD são de outras bancas (IF e Unesc), identificadas.
 - **Autorais:** marcadas como tal.
@@ -416,7 +417,7 @@ Conceitos de controlador × operador, dado pessoal × sensível, princípios (fi
 > P: Qual princípio limita o tratamento ao mínimo necessário? || R: O da necessidade (art. 6º, III).
 > P: Qual o teto da multa simples da LGPD? || R: 2% do faturamento, limitada a R$ 50 milhões por infração (art. 52, II).
 
-## 36 questões
+## 39 questões
 **1.** *(Selecon · 2025 · via Apostila Editora Solução)* Atualmente, na operação de microcomputadores e notebooks, é comum configurar essas máquinas com dispositivos especializados, pertencentes a três categorias. Na primeira, para uso exclusivo na entrada de dados a serem processados, na segunda para utilização unicamente na saída dos dados já processados e uma terceira que corresponde ao emprego de periféricos que podem operar tanto na entrada como na saída de dados, em momentos distintos. Três exemplos de dispositivos pertencentes a cada uma dessas categorias são, respectivamente:
 a) plotter, pendrive e teclado b) webcam, scanner e plotter c) scanner, plotter e pendrive d) teclado, webcam e scanner e) pendrive, teclado e webcam
 
@@ -525,6 +526,15 @@ a) o endereço residencial do titular b) o número de telefone do titular c) a f
 **36.** *(Autoral · estilo Selecon)* Nos termos do art. 52 da Lei nº 13.709/2018, a multa simples aplicável pela autoridade nacional ao agente de tratamento é de até:
 a) 2% do faturamento, limitada a R$ 50 milhões por infração b) 5% do faturamento, limitada a R$ 10 milhões por infração c) 2% do faturamento, sem limite de valor d) 10% do faturamento, limitada a R$ 50 milhões por ano
 
+**37.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Quando se deseja gravar uma imagem com um formato de arquivo com uma compressão ajustável, permitindo uma melhor regulagem da relação entre qualidade e tamanho da imagem, com tamanho máximo de 65.535 X 65.535 pixels, o formato adequado para essa situação é o:
+a) BMP b) EPS c) JPG d) SVG
+
+**38.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Em uma empresa, deseja-se comprar equipamentos que permitem comunicações entre redes, que têm endereços IPs diferentes, facilitando a troca de informações entre essas redes. Além disso, é necessário que esses equipamentos possibilitem conexão com o ambiente de Internet e possuam recursos para filtragem de pacotes. A família à qual esses equipamentos pertencem é a de:
+a) hubs b) pontes c) switches d) roteadores
+
+**39.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Caso um computador se encontre invadido por um vírus que intercepta todas as informações digitadas, via teclado, do computador invadido, está-se diante de um vírus da família:
+a) dialer b) autorun c) injection d) keylogger
+
 ### GABARITO COMENTADO
 1. **(c)** Scanner é de entrada, plotter é de saída e pendrive é de entrada e saída. *Gabarito da apostila.*
 2. **(b)** Disco rígido e pendrive armazenam; scanner e teclado não. *Gabarito oficial (LIMPURB 2022, Q14).*
@@ -562,3 +572,6 @@ a) 2% do faturamento, limitada a R$ 50 milhões por infração b) 5% do faturame
 34. **(a)** Art. 6º, III: necessidade. *Gabarito da apostila; conferido na lei.*
 35. **(c)** Filiação a sindicato é dado sensível (art. 5º, II). *Conferido na lei (autoral).*
 36. **(a)** Art. 52, II. *Conferido na lei (autoral).*
+37. **(c)** JPEG: compressão com perdas e qualidade ajustável; o limite do formato é 65.535 × 65.535 pixels. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q23).*
+38. **(d)** Interligar redes IP diferentes e sair para a internet = roteador (camada 3). *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q24).*
+39. **(d)** Captura o que é digitado = keylogger. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q25).*

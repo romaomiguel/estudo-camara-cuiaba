@@ -14,6 +14,7 @@ peso: medio
 
 **Questões:**
 - **Selecon, com gabarito oficial:** Câmara de Cuiabá 2021, Analista (Q16 a Q19); LIMPURB Cuiabá 2022 (Q21 a Q25).
+- **Selecon, com gabarito oficial:** Câmara de Várzea Grande 2022, Técnico em Informática (Q31). A Q32 (biomas) foi anulada.
 - **Apostila Editora Solução (2026):** questões da própria apostila, sem banca. Marcadas como tal.
 - **Autorais (estilo Selecon):** 10 questões, conferidas no texto da apostila.
 
@@ -381,7 +382,7 @@ Diversidade étnica, peso da agropecuária (soja, milho, pecuária), urbanizaç�
 > P: Cite três povos indígenas de MT. || R: Xavante, Bororo e Paresi (há também Nambikwara, Rikbaktsa, Kawaiwete e outros).
 > P: Qual cidade é polo regional do norte de MT? || R: Sinop.
 
-## 39 questões
+## 40 questões
 **1.** *(Apostila Editora Solução · 2026)* A ocupação colonial do território que atualmente corresponde a Mato Grosso esteve relacionada às expedições bandeirantes, à exploração mineral e à incorporação de áreas interiores aos domínios portugueses. Essas iniciativas provocaram transformações econômicas, territoriais e sociais, afetando especialmente as populações indígenas. Considerando a atuação dos bandeirantes e o processo de ocupação colonial, assinale a alternativa correta.
 a) As expedições bandeirantes tinham finalidade exclusivamente religiosa, sendo proibida a exploração de riquezas minerais e a captura de indígenas. b) A atuação bandeirante envolveu a busca por metais preciosos e a captura de indígenas para escravização, contribuindo para a expansão da ocupação portuguesa e para conflitos com as populações originárias. c) A exploração do ouro começou apenas após a Independência do Brasil, não apresentando relação com a formação dos núcleos coloniais mato-grossenses. d) A presença dos bandeirantes assegurou a preservação integral dos territórios indígenas, sem deslocamentos populacionais ou conflitos. e) A colonização portuguesa concentrou-se exclusivamente no litoral, não alcançando as regiões dos rios Cuiabá e Guaporé durante o período colonial.
 
@@ -499,6 +500,9 @@ a) Amazônica, do Paraguai e Tocantins-Araguaia b) do Paraguai, Tocantins-Aragua
 **39.** *(Autoral · estilo Selecon)* A expansão da agricultura empresarial no Cerrado mato-grossense contou com programas governamentais, entre eles um fruto da cooperação com o Japão, conhecido pela sigla:
 a) Polocentro b) Prodecer c) Incra d) Sudeco
 
+**40.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Foi durante a Era Vargas (1930-1945) que se intensificou a Marcha para o Oeste do território brasileiro, constituída por um conjunto de ações governamentais bastante variadas: seja através da criação de colônias, seja abrindo estradas, seja instalando uma infraestrutura básica, como saneamento e hospitais. Esse processo de ocupação dos "espaços vazios" provocou grandes impactos na ocupação e no desenvolvimento econômico da região Centro-Oeste. Pode-se apreender como um dos objetivos do governo Vargas, ao promover a "expansão das fronteiras", o fato de:
+a) baseado num projeto de centralização política, promover o desenvolvimento da região, assegurando o controle efetivo sobre as regiões de fronteira b) promover a descentralização política e o desenvolvimento econômico da região, como parte da Política de Segurança Nacional do governo c) estimular o desenvolvimento econômico da região e aumentar o caráter federalista brasileiro, que era uma característica política do governo à época d) fortalecer o projeto de desenvolvimento econômico nacional, descentralizado e com pouca participação estatal e da burguesia nacional
+
 ### GABARITO COMENTADO
 1. **(b)** Apresamento de indígenas e busca de metais. *Gabarito da apostila.*
 2. **(b)** As bandeiras paulistas (apresamento e metais) expandiram o território. *Gabarito oficial (LIMPURB 2022, Q21).*
@@ -539,3 +543,4 @@ a) Polocentro b) Prodecer c) Incra d) Sudeco
 37. **(a)** Ponta Porã e Guaporé (este, depois, Rondônia). *Conferido na apostila, pág. 223 (autoral).*
 38. **(b)** Cuiabá → Paraguai; Araguaia → Tocantins-Araguaia; Juruena (formador do Tapajós) → Amazônica. *Conferido na apostila, pág. 227 (autoral).*
 39. **(b)** Prodecer: Programa de Cooperação Nipo-Brasileira para o Desenvolvimento dos Cerrados. *Conferido na apostila, pág. 228 (autoral).*
+40. **(a)** Vargas centralizou o poder (Estado Novo); a Marcha para o Oeste ocupava e controlava as fronteiras. As outras falam em descentralização/federalismo, o oposto do governo Vargas. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q31).*

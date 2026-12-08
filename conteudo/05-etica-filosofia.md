@@ -17,6 +17,7 @@ peso: medio
 
 **Questões:**
 - **Selecon, com gabarito oficial:** Câmara de Cuiabá 2021, Analista (Q20 a Q23); LIMPURB Cuiabá 2022 (Q26 a Q30).
+- **Selecon, com gabarito oficial:** Câmara de Várzea Grande 2022, Técnico em Informática (Q33 a Q35).
 - **Apostila (2026), sem banca:** uma seleção, com o gabarito da apostila.
 - **Autorais:** marcadas como tal.
 
@@ -243,7 +244,7 @@ Kant (universalização e pessoa como fim) e o racionalismo como domínio da raz
 > P: Que afirmações expressam a recusa do livre-arbítrio? || R: Toda ação é predeterminada, e liberdade e predeterminação são incompatíveis.
 > P: O que Sartre quis dizer com "o homem está condenado a ser livre"? || R: Que não podemos deixar de escolher e somos responsáveis por nossas escolhas.
 
-## 22 questões
+## 25 questões
 **1.** *(Selecon · Câmara Municipal de Cuiabá · Analista Legislativo · 2021)* Protágoras é conhecido pelo pensamento sobre a subjetividade relativista e, a partir dela, ter ensinado aos seus seguidores a construírem seu mundo e serem produtores de sua história e destino. Por ser agnóstico, afastou-se dos mitos e buscou um novo caminho na direção dos valores humanos. A frase que se perpetuou, na qual sintetiza as suas afirmações, é:
 a) O homem é a medida de todas as coisas. b) Onde não há lei, não há liberdade. c) Ter muitos amigos é não ter nenhum. d) A ociosidade é a mãe da filosofia.
 
@@ -310,6 +311,15 @@ a) A autonomia moral pressupõe a capacidade de avaliar racionalmente normas e d
 **22.** *(Autoral · estilo Selecon)* Na ética kantiana, a vontade que se submete a uma lei que ela própria se dá pela razão é chamada de:
 a) heterônoma b) autônoma c) hedonista d) utilitarista
 
+**23.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Um regime político no qual a soberania é exercida por cidadãos livres é uma:
+a) ditadura b) autocracia c) democracia d) monarquia absolutista
+
+**24.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Afirmar que seres humanos possuem livre-arbítrio para agir é afirmar que:
+a) seres humanos são incapazes de agir segundo suas próprias escolhas b) seres humanos são capazes de escolher suas próprias ações c) nenhuma ação humana é o resultado de uma escolha livre d) todas as ações humanas são reflexos involuntários
+
+**25.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* A ideia de que juízos de valor são subjetivos expressa uma concepção segundo a qual juízos de valor são:
+a) universalmente válidos b) atemporalmente corretos c) objetivamente verdadeiros ou falsos d) relativos a pontos de vista particulares
+
 ### GABARITO COMENTADO
 1. **(a)** "O homem é a medida de todas as coisas." *Gabarito oficial (Analista 2021, Q21).*
 2. **(c)** Relativismo: não há verdades morais absolutas. *Gabarito oficial (LIMPURB 2022, Q27).*
@@ -333,3 +343,6 @@ a) heterônoma b) autônoma c) hedonista d) utilitarista
 20. **(b)** *Conferido no conteúdo clássico (autoral).*
 21. **(a)** *Gabarito da apostila.*
 22. **(b)** Autonomia. *Conferido no conteúdo clássico (autoral).*
+23. **(c)** Soberania dos cidadãos livres = democracia. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q33).*
+24. **(b)** Livre-arbítrio = capacidade de escolher as próprias ações. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q34).*
+25. **(d)** Subjetivo = depende do sujeito, relativo a pontos de vista particulares. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q35).*

@@ -17,6 +17,7 @@ peso: alto
 **Questões reais:**
 - Selecon · **Câmara Municipal de Cuiabá 2021**, Analista Legislativo (Q1 a Q7) e Técnico Legislativo (Q1 a Q5), com o gabarito oficial.
 - Selecon · **EMGEPRON 2021**, **CREA-RJ 2023**, **LIMPURB Cuiabá 2022** e **Boa Vista-RR 2019** (nível superior), com o gabarito oficial.
+- Selecon · **Câmara de Várzea Grande 2022**, Técnico em Informática (nível médio, Q1 a Q20), com o gabarito oficial. O texto-base é uma crônica de Rubem Braga e entra só resumido.
 - Questões **Selecon** reunidas na apostila, com o gabarito da apostila. A apostila informa só banca e ano, não a prova.
 
 **Questões deixadas de fora:**
@@ -452,7 +453,7 @@ Passar do direto para o indireto, ajustando tempo verbal, pessoa e advérbios.
 > P: O futuro do presente vira o que no discurso indireto? || R: Futuro do pretérito (irei → iria).
 > P: O que é discurso indireto livre? || R: A fala do personagem fundida à voz do narrador, sem verbo dicendi nem marcação.
 
-## 43 questões
+## 63 questões
 *Os textos das provas da Câmara 2021 aparecem só nos trechos citados nos enunciados. Onde foi preciso, há um resumo entre colchetes.*
 
 **1.** *(Selecon · Câmara Municipal de Cuiabá · Analista Legislativo · 2021)* [Texto: "A crise da ecologia psíquica", Eduardo Giannetti.] "Todo ato, por mais simples, extrapola em muito a intenção de quem o pratica". A ideia presente na expressão "por mais", no trecho, é equivalente a:
@@ -584,6 +585,66 @@ a) gás b) nível c) rápida d) médico
 **43.** *(Selecon · Prefeitura de Boa Vista-RR · Analista de Sistemas · 2019)* Em "Os cientistas notaram uma maior incidência da enfermidade" (1º parágrafo), a expressão "uma maior incidência da enfermidade" está corretamente substituída pelo pronome oblíquo correspondente em:
 a) os cientistas lhes notaram b) os cientistas notaram-lhe c) os cientistas os notaram d) os cientistas notaram-na
 
+**44.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* (Texto-base: a crônica "Cafezinho", de Rubem Braga. Resumo: um repórter reclama que esperou horas por um delegado que "foi tomar um cafezinho". O narrador, com humor, transforma o "ele foi tomar café" numa fuga leve e simpática das complicações da vida: propõe deixar esse recado para o amigo, o credor, a tristeza e até a morte, e até comprar um chapéu só para deixá-lo como prova de que "volta logo". Termina convidando: "Vamos, vamos tomar um cafezinho.") Considerando as marcas composicionais do texto, pode-se afirmar que "Cafezinho", de Rubem Braga, é um exemplo de:
+a) novela b) crônica c) epílogo d) editorial
+
+**45.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* (Texto "Cafezinho", de Rubem Braga.) Segundo o texto, a irritação do repórter pode ser explicada devido ao fato de o delegado:
+a) consumir muito café ao longo do dia b) ter deixado o seu próprio chapéu na delegacia c) ter se ausentado do trabalho por um longo período d) ser uma pessoa sem imaginação e com pouco senso de humor
+
+**46.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* (Texto "Cafezinho", de Rubem Braga.) O narrador do texto expressa uma avaliação bastante clara quanto ao habitual consumo de café por parte do carioca. Diante disso, o narrador:
+a) apresenta uma postura ambígua, ora destacando os benefícios, ora destacando os males do consumo da bebida b) destaca que esse hábito é saudável e faz parte da nossa cultura, ajudando-nos a enfrentar os desafios cotidianos c) revela desaprovação, considerando que esse hábito prejudica a produtividade de trabalhadores e trabalhadoras do país d) mostra-se preocupado com a falta de senso de humor das pessoas, o que seria a causa de muitos males e enfermidades
+
+**47.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* (Texto "Cafezinho", de Rubem Braga.) De uma forma geral, o texto adota uma linguagem predominantemente:
+a) regional, com constantes marcas socioculturais do Rio de Janeiro b) científica, com rigor técnico na descrição do comportamento humano c) informal, dando foco a cenas do cotidiano dos cidadãos do Rio de Janeiro d) formal, sem qualquer uso de expressões populares ou de coloquialismos
+
+**48.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* No trecho "Ah! fujamos assim, sem drama, sem tristeza, fujamos assim", há predomínio da sequência textual:
+a) argumentativa b) dissertativa c) narrativa d) injuntiva
+
+**49.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* No trecho "Naturalmente o Sr. Bonifácio morreu afogado no cafezinho", há o uso de uma figura de linguagem, que adota um tom exagerado na expressão de uma ideia. Essa figura de linguagem denomina-se:
+a) catacrese b) hipérbato c) hipérbole d) pleonasmo
+
+**50.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Em "Podemos, ainda, deixar o chapéu. Devemos até comprar um chapéu especialmente para deixá-lo", no texto, o pronome destacado ("lo", em "deixá-lo") faz referência a:
+a) chapéu b) parente c) credor d) morte
+
+**51.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* À luz da norma-padrão, o plural da frase "Ele comprará um troféu e um álbum para o filho" será:
+a) Eles comprarão uns trofeis e uns albuns para os filhos. b) Eles comprarão uns troféis e uns álbuns para os filhos. c) Eles comprarão uns trofeus e uns albuns para os filhos. d) Eles comprarão uns troféus e uns álbuns para os filhos.
+
+**52.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Em "Eles estudaram tanto que conseguiram aprovação em vários concursos", os conectivos destacados ("tanto" e "que") veiculam juntos a ideia de:
+a) conformidade b) consequência c) comparação d) condição
+
+**53.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Em "Muitas pessoas com sede de justiça dirigiram-se à sede do governo para protestar", as palavras destacadas (as duas ocorrências de "sede") constituem um par de:
+a) homônimos b) parônimos c) antônimos d) sinônimos
+
+**54.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Em "Provavelmente todos os candidatos farão boa prova", o advérbio destacado ("Provavelmente") veicula a noção de:
+a) modo b) tempo c) dúvida d) intensidade
+
+**55.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* À luz da norma-padrão, a oração "Ele escrevia cartas diariamente", na voz passiva, será:
+a) Cartas são escritas por ele diariamente. b) Cartas eram escritas por ele diariamente. c) Cartas foram escritas por ele diariamente. d) Cartas seriam escritas por ele diariamente.
+
+**56.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Um antônimo possível para a palavra "credor" é:
+a) traidor b) devedor c) merecedor d) trapaceador
+
+**57.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Em "A vida é triste e complicada. Diariamente é preciso falar com um número excessivo de pessoas", todas as palavras destacadas ("triste", "complicada" e "excessivo") são:
+a) substantivos b) pronomes c) advérbios d) adjetivos
+
+**58.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* A oração que conta com todas as palavras devidamente acentuadas de acordo com a norma-padrão é:
+a) Eles tem muitas ideias para oferecer aos franceses e ingleses. b) Eles têm muitas ideias para oferecer aos franceses e ingleses. c) Eles têm muitas idéias para oferecer aos franceses e ingleses. d) Eles têm muitas idéias para oferecer aos francêses e inglêses.
+
+**59.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Em "Quando vier a grande hora de nosso destino, nós teremos saído há uns cinco minutos para tomar um café", a forma verbal destacada ("vier") está conjugada no:
+a) futuro do presente do indicativo b) futuro do pretérito do indicativo c) presente do subjuntivo d) futuro do subjuntivo
+
+**60.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Em termos morfológicos, a palavra "cafezinho" foi criada por meio do processo de:
+a) composição por justaposição b) composição por aglutinação c) derivação prefixal d) derivação sufixal
+
+**61.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* A sequência de palavras que apresenta todos os itens grafados de acordo com a ortografia padrão da língua portuguesa é:
+a) capcioso – elocubração – procrastinar b) capcioso – elucubração – procrastinar c) capsioso – elucubração – procastinar d) capsioso – elocubração – procastinar
+
+**62.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Em "Quando vier a grande hora de nosso destino, nós teremos saído há uns cinco minutos para tomar um café", a oração em destaque ("Quando vier a grande hora de nosso destino") é classificada como subordinada adverbial:
+a) temporal b) concessiva c) condicional d) consecutiva
+
+**63.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Em "Ele esperou longamente, e chegou à conclusão de que o funcionário passou o dia inteiro tomando café", há:
+a) uma oração coordenada b) duas orações coordenadas c) três orações coordenadas d) quatro orações coordenadas
+
 ### GABARITO COMENTADO
 1. **(b)** "Por mais (que)" é concessivo, equivalente a "ainda que". *Gabarito oficial (Analista 2021, Q1).*
 2. **(c)** Depois dos dois-pontos vêm exemplos que demonstram a afirmação anterior. *Gabarito oficial (Q2).*
@@ -628,3 +689,23 @@ a) os cientistas lhes notaram b) os cientistas notaram-lhe c) os cientistas os n
 41. **(b)** "A não ser que" = "salvo se": condição. *Gabarito oficial (Boa Vista 2019, Q5).*
 42. **(b)** Ambas são paroxítonas acentuadas (fósseis, terminada em ditongo; nível, terminada em -l). *Gabarito oficial (Q6).*
 43. **(d)** Objeto direto feminino singular → "a", que vira "-na" depois de verbo terminado em -m. *Gabarito oficial (Q7).*
+44. **(b)** Texto curto, do cotidiano, com tom leve, humor e reflexão pessoal do narrador = crônica. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q1).*
+45. **(c)** O repórter esperou longamente porque o delegado "foi tomar um cafezinho" e não voltava: ausência longa do trabalho. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q2).*
+46. **(b)** O narrador vê o cafezinho com simpatia ("uma das delícias do gênio carioca"), como um jeito de escapar das complicações da vida. Não há desaprovação (C) nem ambiguidade (A). *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q3).*
+47. **(c)** Crônica: linguagem informal, diálogos curtos e cenas do dia a dia carioca. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q4).*
+48. **(d)** "Fujamos" está no imperativo: é um convite/ordem ao leitor = sequência injuntiva. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q5).*
+49. **(c)** Exagero intencional = hipérbole. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q6).*
+50. **(a)** "Deixá-lo" = deixar o chapéu. O pronome retoma o substantivo anterior. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q7).*
+51. **(d)** Troféu → troféus (o acento do ditongo aberto "éu" se mantém); álbum → álbuns (paroxítona terminada em -uns leva acento). *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q8).*
+52. **(b)** "Tanto... que" introduz a consequência de estudar muito. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q9).*
+53. **(a)** Mesma grafia, sentidos diferentes (sêde = vontade; séde = local) = homônimos (homógrafos). *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q10).*
+54. **(c)** "Provavelmente" é advérbio de dúvida. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q11).*
+55. **(b)** O verbo auxiliar fica no mesmo tempo do verbo da ativa: escrevia (pretérito imperfeito) → eram escritas. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q12).*
+56. **(b)** Credor (quem tem a receber) × devedor (quem deve). *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q13).*
+57. **(d)** Caracterizam substantivos (vida, número) = adjetivos. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q14).*
+58. **(b)** "Têm" (plural) leva circunflexo; "ideias" perdeu o acento no Acordo Ortográfico (ditongo aberto em paroxítona); franceses e ingleses não têm acento. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q15).*
+59. **(d)** "Quando eu/ele vier" = futuro do subjuntivo de "vir". *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q16).*
+60. **(d)** Café + sufixo diminutivo "-zinho" = derivação sufixal. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q17).*
+61. **(b)** Grafias corretas: capcioso, elucubração, procrastinar. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q18).*
+62. **(a)** "Quando" indica tempo = adverbial temporal. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q19).*
+63. **(b)** "Ele esperou longamente" e "chegou à conclusão" são coordenadas (ligadas por "e"). "De que o funcionário passou..." é subordinada, e "tomando café" é reduzida de gerúndio. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q20).*

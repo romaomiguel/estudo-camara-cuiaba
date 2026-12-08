@@ -16,6 +16,7 @@ peso: medio
 
 **Questões:**
 - **reais:** Selecon · **Câmara de Cuiabá 2021**, Analista (Q8 a Q12) e Técnico (Q6 a Q9), **EMGEPRON 2021** e **LIMPURB Cuiabá 2022**, com o gabarito oficial;
+- **reais:** Selecon · **Câmara de Várzea Grande 2022**, Técnico em Informática (Q26 a Q30), com o gabarito oficial;
 - **da apostila:** questões **Selecon**, com o gabarito da apostila;
 - **autorais:** marcadas como tal.
 
@@ -255,7 +256,7 @@ Probabilidade a partir de uma **tabela** (Câmara 2021 Analista: mulher ou conta
 > P: Se P(A) = 0,3, quanto vale P(não A)? || R: 0,7.
 > P: Como se calcula P(A e B) para eventos independentes? || R: P(A) · P(B).
 
-## 40 questões
+## 45 questões
 **1.** *(Selecon · Câmara Municipal de Cuiabá · Analista Legislativo · 2021)* Considerando três conjuntos A, B e C não vazios tais que A ⊂ B e C − B = C. Portanto, necessariamente, é verdade que:
 a) algum elemento de A é elemento de C b) nenhum elemento de A é elemento de C c) algum elemento de B é elemento de C d) nenhum elemento de B é elemento de A
 
@@ -376,6 +377,21 @@ a) 20% b) 30% c) 50% d) 70%
 **40.** *(Selecon · LIMPURB Cuiabá · Analista de Tecnologia · 2022)* Um arquiteto apresentou os projetos A e B para a prefeitura de um município. Considere que a probabilidade de o projeto A ser aprovado seja de 80% e que a probabilidade de o projeto B ser aprovado seja de 60%. Se a aprovação de um projeto é independente da aprovação do outro, a probabilidade de somente o projeto B ter sido aprovado é de:
 a) 12% b) 15% c) 18% d) 20%
 
+**41.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Uma pousada possui N quartos, munidos ou não de lareira e frigobar. Sabe-se que 12 quartos têm lareira, 10 têm frigobar e 8 têm lareira e frigobar. Se dois quartos não têm nem lareira nem frigobar, o valor de N é:
+a) 12 b) 16 c) 24 d) 32
+
+**42.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Bernardo comemorou seu aniversário em um domingo e, 150 dias depois, aconteceu o casamento de Flávia. Portanto, Flávia se casou no seguinte dia da semana:
+a) quarta-feira b) terça-feira c) domingo d) sábado
+
+**43.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Uma loja de roupas oferece cinco modelos diferentes de camisas vermelhas, dois modelos diferentes de camisas azuis, quatro modelos diferentes de camisas pretas e três modelos diferentes de camisas brancas. O número máximo de maneiras diferentes de uma pessoa comprar exatamente duas camisas que não sejam da mesma cor corresponde a:
+a) 67 b) 69 c) 71 d) 73
+
+**44.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Romeu, em um almoço de família, afirmou: "Eu vou comer esse nhoque todo ou não me chamo Romeu". A negação da afirmação de Romeu é:
+a) Eu vou comer esse nhoque todo ou me chamo Romeu b) Eu não vou comer esse nhoque todo e me chamo Romeu c) Eu vou comer esse nhoque todo e não me chamo Romeu d) Eu não vou comer esse nhoque todo ou não me chamo Romeu
+
+**45.** *(Selecon · Câmara Municipal de Várzea Grande · Técnico em Informática · 2022)* Dona Lourdes, contando histórias antigas para seus netos, lembrou que disse ao avô deles a seguinte frase P: "Se eu não me caso com você, então eu volto para Portugal". Uma frase logicamente equivalente a P é a seguinte:
+a) Se eu me caso com você, então eu volto para Portugal b) Se eu me caso com você, então eu não volto para Portugal c) Se eu volto para Portugal, então eu não me caso com você d) Se eu não volto para Portugal, então eu me caso com você
+
 ### GABARITO COMENTADO
 1. **(b)** A está dentro de B, e C não toca B (C ∩ B = ∅). Logo A ∩ C = ∅. *Gabarito oficial (Analista 2021, Q9).*
 2. **(a)** Está em M e fora de P e de Q: tem até 50 anos e não nasceu em Cuiabá. *Gabarito oficial (Técnico 2021, Q6).*
@@ -417,3 +433,8 @@ a) 12% b) 15% c) 18% d) 20%
 38. **(d)** 2 × 0,02 × 0,98 = 0,0392 = **3,92%**. *Gabarito oficial (Q12).*
 39. **(b)** Falam os dois: 18 + 16 − 20 = 14. Falam só um: 6. 6/20 = **30%**. *Gabarito oficial (Q20).*
 40. **(a)** P(A não aprovado) × P(B aprovado) = 0,2 × 0,6 = **12%**. *Gabarito oficial (LIMPURB, Q11).*
+41. **(b)** Com algum dos dois: 12 + 10 − 8 = 14. Mais os 2 sem nenhum: N = **16**. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q26).*
+42. **(a)** 150 = 7 × 21 + 3. Três dias depois de domingo = **quarta-feira**. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q27).*
+43. **(c)** Pares de cores: 5·2 + 5·4 + 5·3 + 2·4 + 2·3 + 4·3 = 10 + 20 + 15 + 8 + 6 + 12 = **71**. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q28).*
+44. **(b)** ~(p ∨ ~q) = ~p ∧ q: não vou comer **e** me chamo Romeu. *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q29).*
+45. **(d)** Contrapositiva: (~p → q) ≡ (~q → p). "Se não volto para Portugal, então me caso com você." *Gabarito oficial (Câmara de Várzea Grande 2022, Técnico em Informática, Q30).*
